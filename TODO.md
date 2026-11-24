@@ -1,4 +1,4 @@
-<!-- rendered by todo from todo.json (61 open, 20 closed in todo-history.json; seal fce3d18b0657): do not edit by hand, `todo check` fails on a hand edit. Change items with the todo CLI; a hand edit is recovered with `todo import`. -->
+<!-- rendered by todo from todo.json (59 open, 23 closed in todo-history.json; seal e40b1d46ea6a): do not edit by hand, `todo check` fails on a hand edit. Change items with the todo CLI; a hand edit is recovered with `todo import`. -->
 # hub TODO
 
 ## Own bugs
@@ -29,26 +29,6 @@
   · added: 2026-10-23
 
 ## Open decisions
-
-- **hb-2 · The git-side gates are off**
-  (setup 2026-10-05): `.githooks/{pre-commit,commit-msg,
-  check-pass}` are installed, but `core.hooksPath` is unset and `githooks.checks` has no
-  checks CLI (setup reports `needs-jacob`). The hook wiring itself is done: Jacob's
-  applied proposal, `cmp`-equal to `settings.proposed.json`, committed 10589a4
-  (2026-10-13, Q6b).
-  · added: 2026-10-19
-
-- **hb-3 · When to refresh `docs/inputs/` again.**
-  `./dev.sh check` prints drift as a note,
-  never a fail: the copies are snapshots, and a top-level plan edit must not block a
-  hub commit. Refresh before handing the cloud a new pass (`./dev.sh refresh`).
-  · added: 2026-10-19
-
-- **hb-7 · `.claude/settings.json` is modified and uncommitted, not by an agent here**
-  (mtime 2026-10-15 20:45; +3 hook registrations: git-funnel, store-guard x2). It is
-  most likely Jacob applying setup's proposal for the 790d4bd render (Own limits,
-  "checks is red"). Left unstaged by tl-316; Jacob's to commit.
-  · added: 2026-10-19
 
 - **hb-81 · Which environment variable carries the parent's token to a child under tree-env (hb-78)**
   2026-11-03 (tl-664): hb-78 answered tree-env, but §5 has the child read both its own token and the parent's from the environment, and the only token variable the plan names is HUB_TOKEN (the child's own, hb-69); the registration body also carries the child's own token, so the two differ and cannot share one name
@@ -136,6 +116,13 @@
   · files: PLAN-routing-tree.md
   · done when: routing-tree §20 and §24 no longer contradict the hybrid answer, or the planner says why they stand
   · added: 2026-10-20
+
+## Stalls
+
+- **hb-82 · D2: unsized open items (51)**
+  oldest 2026-10-19: hb-1; hb-10; hb-11; hb-12; hb-13; hb-14; hb-15; hb-16; hb-17; hb-18; hb-19; hb-22; hb-24; hb-25; hb-31; hb-34; hb-36; hb-37; hb-38; hb-39; hb-40; hb-41; hb-42; hb-43; hb-44; hb-45; hb-46; hb-47; hb-48; hb-49; hb-50; hb-51; hb-52; hb-53; hb-54; hb-55; hb-56; hb-57; hb-58; hb-59; hb-60; hb-61; hb-62; hb-63; hb-64; hb-65; hb-66; hb-67; hb-68; hb-76; hb-79
+  · detector: D2 on unsized open items, count 51, last seen 2026-11-24; clears with: todo edit ID --size S|M|L (never ready until sized), or close it
+  · added: 2026-11-03
 
 ## Notes
 

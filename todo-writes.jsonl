@@ -2,3 +2,13 @@
 {"at": "2026-11-03T13:33:42Z", "verb": "answer", "ids": ["hb-78"], "by": "unattributed", "why": null, "seal_before": "ebd7c87dd27fa2e0", "seal_after": "782a6bfd184a4681", "rename": null}
 {"at": "2026-11-03T13:33:48Z", "verb": "answer", "ids": ["hb-78"], "by": "unattributed", "why": null, "seal_before": "782a6bfd184a4681", "seal_after": "49163fef72b50d98", "rename": null}
 {"at": "2026-11-03T13:38:13Z", "verb": "add", "ids": ["hb-81"], "by": "unattributed", "why": null, "seal_before": "49163fef72b50d98", "seal_after": "5e58be2436eb9006", "rename": null}
+{"at": "2026-11-03T14:31:56Z", "verb": "done", "ids": ["hb-2"], "by": "unattributed", "why": null, "seal_before": "5e58be2436eb9006", "seal_after": "d08f1bc04c3f234d", "rename": null}
+{"at": "2026-11-03T14:31:57Z", "verb": "done", "ids": ["hb-7"], "by": "unattributed", "why": null, "seal_before": "d08f1bc04c3f234d", "seal_after": "dee2a38da9b4f4ca", "rename": null}
+{"at": "2026-11-03T14:31:58Z", "verb": "done", "ids": ["hb-3"], "by": "unattributed", "why": null, "seal_before": "dee2a38da9b4f4ca", "seal_after": "9b20c1f2691a355c", "rename": null}
+{"at": "2026-11-03T23:39:48Z", "verb": "detect", "ids": ["hb-82"], "by": "unattributed", "why": null, "seal_before": "9b20c1f2691a355c", "seal_after": "1e3e946df759538b", "rename": null}
+{"at": "2026-11-19T01:03:35Z", "verb": "detect", "ids": ["hb-82"], "by": "unattributed", "why": null, "seal_before": "1e3e946df759538b", "seal_after": "6d2bbd4aa2e7893f", "rename": null}
+{"at": "2026-11-19T17:36:23Z", "verb": "detect", "ids": ["hb-82"], "by": "unattributed", "why": null, "seal_before": "6d2bbd4aa2e7893f", "seal_after": "b11ef02acc3d0f5f", "rename": null}
+{"at": "2026-11-20T12:03:17Z", "verb": "detect", "ids": ["hb-82"], "by": "unattributed", "why": null, "seal_before": "b11ef02acc3d0f5f", "seal_after": "2cbc115fde9aac58", "rename": null}
+{"at": "2026-11-21T17:29:28Z", "verb": "detect", "ids": ["hb-82"], "by": "unattributed", "why": null, "seal_before": "2cbc115fde9aac58", "seal_after": "354aca0c669d3b46", "rename": null}
+{"at": "2026-11-24T15:29:42Z", "verb": "detect", "ids": ["hb-82"], "by": "unattributed", "why": null, "seal_before": "354aca0c669d3b46", "seal_after": "691183bdcf0f1db2", "rename": null}
+{"at": "2026-11-24T17:32:15Z", "verb": "correct", "ids": ["hb-2"], "by": "hub", "why": null, "seal_before": "691183bdcf0f1db2", "seal_after": "691183bdcf0f1db2", "rename": null, "correction": {"id": "hb-2", "sha256": "546341fda9e80a3da18cfe65cdc0f0a733e460328e036fa5c9059561aea3d75b", "reason": "the old text named an absolute home path, which the leak audit (./dev.sh test leaks) refuses; the path is now written relative to the claudeTest root (tl-674)"}}
